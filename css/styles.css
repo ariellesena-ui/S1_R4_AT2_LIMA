@@ -1,0 +1,184 @@
+*{
+    box-sizing:border-box ;
+    margin: 0;
+    padding: 0; 
+    text-decoration: none;
+    list-style: none;
+
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(196, 222, 229);
+}
+
+header{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+}
+
+main {
+    width: 100%;
+    height: 1400px;
+}
+
+
+.cabecario {
+    display: flex;
+    gap:10px
+}
+
+.cor {
+    color: black;
+}
+
+.descricao {
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ padding-top: 50px;
+ gap: 15px;
+
+}
+
+.catalogo {
+    background-color: rgb(162, 217, 249);
+    width: 130px;
+    height: 25px;
+    padding: 2px;
+    border-radius: 20px;
+    gap: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.fa-user {
+    color: blue;
+}
+
+.fa-circle {
+    font-size: 9px;
+    color: rgb(0, 115, 255);
+
+}
+
+footer {
+background-color: aliceblue;
+width: 100%;
+height: 55px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: rgba(0, 0, 0, 0.545);
+border-top: 1px solid rgba(0, 0, 0, 0.255);
+}
+
+.benefit-card {
+    width: 100%;
+    height: 100px;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.benefits-section {
+    width: 25%;
+    height: 70%;
+    background-color: rgb(216, 238, 250);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    gap: 15px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.benefit-icon {
+    width: 50px;
+    height: 50px;
+    background-color:rgb(176, 202, 255) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.fa-truck {
+    font-size: 25px;
+    color: rgb(72, 72, 255);
+
+}
+
+article {
+    width:400px;
+    height: 550px;
+    background-color: rgb(158, 201, 227);
+  border-radius: 15px ;
+  overflow: hidden;
+}
+
+.div-top{
+   width:100% ; 
+   height:50%;
+   margin: 20px;
+   
+}
+
+.div-bottom {
+    width:100% ;
+    height:50% ;
+    background-color: aliceblue;
+    padding: 15px;
+}
+
+img{
+    width: 90%;
+    height: 100%;
+}
+.product-category {
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+
+.preco {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+button {
+    width: 100%;
+    height: 50px;
+    background-color: rgb(46, 46, 238);
+    color: aliceblue;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.fa-credit-card {
+    display: flex;
+}
+
+.cards {
+    width: 100%;
+    height: 1000px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    padding-left: 100px;
+    padding-top: 40px;
+    gap: 40px;
+}
